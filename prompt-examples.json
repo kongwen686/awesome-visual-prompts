@@ -1,0 +1,482 @@
+[
+  {
+    "id": "paper-landmark",
+    "medium": "paper",
+    "composition": "diagonal",
+    "light": "side",
+    "palette": "verm",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "把一座八角山亭搭在七层剪纸山脊上，一道朱红楼梯从谷底接到亭前平台",
+      "en": "Build an octagonal pavilion on seven cut-paper ridges. Run a single vermilion staircase from the valley to the landing"
+    },
+    "exercise": {
+      "zh": "把光源移到右边，检查每级台阶下的影子是否也换了方向。",
+      "en": "Move the light to the right. Do the shadows under each step change sides?"
+    }
+  },
+  {
+    "id": "botanical-study",
+    "medium": "photo",
+    "composition": "thirds",
+    "light": "back",
+    "palette": "cool",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "一朵刚舒展的蓝色鸢尾，近处花瓣有一粒露珠，细叶斜穿远处的虚焦区",
+      "en": "Frame a newly opened blue iris with one dewdrop on the nearest petal and narrow leaves crossing the distant blur"
+    },
+    "exercise": {
+      "zh": "把焦点从露珠移到叶脉，看前后景怎样交换主次。",
+      "en": "Shift focus from the drop to the veins. Which plane now holds your attention?"
+    }
+  },
+  {
+    "id": "capillary-clay-diffuser",
+    "medium": "studio",
+    "composition": "center",
+    "light": "soft",
+    "palette": "earth",
+    "ratio": "1:1",
+    "subject": {
+      "zh": "六片无釉陶翼环绕一汪浅水，陶翼底端吸水后颜色渐深，保留干燥顶部的颗粒",
+      "en": "Arrange six unglazed clay fins around a shallow pool. Let the damp bases darken gradually and keep the dry tips grainy"
+    },
+    "exercise": {
+      "zh": "把相机降到水面附近，检查陶翼与水面的接触点。",
+      "en": "Lower the camera to the waterline. Check where the fins meet the pool."
+    }
+  },
+  {
+    "id": "communicating-vessels-model",
+    "medium": "model",
+    "composition": "front",
+    "light": "soft",
+    "palette": "cool",
+    "ratio": "4:3",
+    "subject": {
+      "zh": "五只形状各异的敞口玻璃容器底部相连，同一种蓝色液体静止，五处液面在同一高度",
+      "en": "Connect five open glass vessels of different shapes at the base. Keep the same resting blue liquid at one level in all five"
+    },
+    "exercise": {
+      "zh": "只改一个容器的宽度，以水平辅助线核对液面高度。",
+      "en": "Change one vessel’s width. Use a horizontal guide to check all five surfaces."
+    }
+  },
+  {
+    "id": "pocket-garden-keeper",
+    "medium": "felt",
+    "composition": "center",
+    "light": "soft",
+    "palette": "moss",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "戴毛毡帽的小园丁扶着纸口袋中的第一株幼苗，铲子靠在袋口，露出一小截木柄",
+      "en": "A tiny gardener in a felt hat supports the first sprout in a paper pocket. A spade rests against the seam with its handle visible"
+    },
+    "exercise": {
+      "zh": "把幼苗换成一株垂头的花，调整手掌的支撑位置。",
+      "en": "Replace the sprout with a drooping flower. Where does the supporting hand move?"
+    }
+  },
+  {
+    "id": "lantern-corridor-memory",
+    "medium": "ink",
+    "composition": "depth",
+    "light": "dusk",
+    "palette": "earth",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "提灯的人穿过三重门框，长廊湿润的石板映出一小段灯光，撕纸痕迹留在画面边缘",
+      "en": "Follow a lantern bearer through three nested doorways. Wet flagstones catch a short amber reflection. Keep torn paper at the margins"
+    },
+    "exercise": {
+      "zh": "删掉中间的门框，看长廊的深度如何变化。",
+      "en": "Remove the middle doorway. How much depth remains?"
+    }
+  },
+  {
+    "id": "celadon-cup-watercolor-field",
+    "medium": "wash",
+    "composition": "thirds",
+    "light": "soft",
+    "palette": "moss",
+    "ratio": "4:3",
+    "subject": {
+      "zh": "浅色石板上只有一只青瓷杯，杯底的釉色沿纸面晕开，化成远处的芦苇和小桥",
+      "en": "Place one celadon cup on pale stone. Let a wash of glaze spread across the paper into distant reeds and a small bridge"
+    },
+    "exercise": {
+      "zh": "收窄水彩晕染范围，检查杯底的轮廓是否仍然完整。",
+      "en": "Narrow the wash and check the contour at the foot of the cup."
+    }
+  },
+  {
+    "id": "canal-watercolor-journal",
+    "medium": "wash",
+    "composition": "depth",
+    "light": "mist",
+    "palette": "cool",
+    "ratio": "4:3",
+    "subject": {
+      "zh": "晨雾中的水巷从拱桥下穿过，两侧屋檐倒映在水中，一只小船系在前景的石阶旁",
+      "en": "A misty canal passes under a stone arch. Eaves reflect in the water. Tie a single skiff to the nearest steps"
+    },
+    "exercise": {
+      "zh": "只移走小船，观察建筑尺度的参照发生了什么变化。",
+      "en": "Remove just the skiff. What now gives the buildings their scale?"
+    }
+  },
+  {
+    "id": "courtyard-shadow-library",
+    "medium": "photo",
+    "composition": "depth",
+    "light": "side",
+    "palette": "earth",
+    "ratio": "4:3",
+    "subject": {
+      "zh": "阅读庭院有一道架在浅水上的木廊，穿孔铜顶将成排的斑点投在混凝土长凳上",
+      "en": "A timber walkway crosses a shallow reading court. A perforated copper roof casts rows of dots on a concrete bench"
+    },
+    "exercise": {
+      "zh": "把屋顶的小孔换成长缝，检查地面的投影。",
+      "en": "Replace round holes with long slots and inspect the projected pattern."
+    }
+  },
+  {
+    "id": "stone-vault-miniature",
+    "medium": "model",
+    "composition": "iso",
+    "light": "side",
+    "palette": "earth",
+    "ratio": "1:1",
+    "subject": {
+      "zh": "一座四柱石拱顶模型旁依次排开楔形石、半道肋拱和合拢的石拱，接缝清晰",
+      "en": "Place wedge stones, a partial rib and a closed arch in sequence beside a four-column stone vault with legible joints"
+    },
+    "exercise": {
+      "zh": "调低观察角度，判断还能否分清肋拱与顶面的连接。",
+      "en": "Lower the view and check whether the ribs still meet the roof clearly."
+    }
+  },
+  {
+    "id": "tea-mountain-droplet",
+    "medium": "studio",
+    "composition": "center",
+    "light": "back",
+    "palette": "moss",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "透明玻璃珠包住一片梯田茶山，石阶沿山势通向小亭，珠外散放三枚茶叶作尺度参照",
+      "en": "Enclose terraced tea fields in a glass bead. Let steps reach a hillside pavilion. Place three tea leaves outside for scale"
+    },
+    "exercise": {
+      "zh": "将玻璃珠换成磨砂玻璃，比较山路的可读性。",
+      "en": "Switch to frosted glass and compare the visibility of the path."
+    }
+  },
+  {
+    "id": "silent-observatory-paper",
+    "medium": "paper",
+    "composition": "thirds",
+    "light": "side",
+    "palette": "verm",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "一条细长的白色纸阶越过黑色山脊，尽头是一间圆顶观星台，天空只留一枚小小的红日",
+      "en": "Run a narrow white paper staircase across a black ridge to a domed observatory. Leave a single small red sun above"
+    },
+    "exercise": {
+      "zh": "仅放大太阳，检查观星台是否仍是视觉中心。",
+      "en": "Enlarge only the sun. Does the observatory still hold the eye?"
+    }
+  },
+  {
+    "id": "future-seed-specimen",
+    "medium": "studio",
+    "composition": "center",
+    "light": "back",
+    "palette": "moss",
+    "ratio": "1:1",
+    "subject": {
+      "zh": "一枚想象中的种荚张开两片薄膜翅，细密的支脉从种壳延伸到透明边缘",
+      "en": "Give a fictional seed pod two translucent wings. Trace fine branching ribs from the hard shell to the transparent tips"
+    },
+    "exercise": {
+      "zh": "将薄膜换成不透明的纸，比较边缘的明暗。",
+      "en": "Replace the membrane with opaque paper. Compare the edges."
+    }
+  },
+  {
+    "id": "basalt-tidepool",
+    "medium": "photo",
+    "composition": "overhead",
+    "light": "soft",
+    "palette": "cool",
+    "ratio": "1:1",
+    "subject": {
+      "zh": "玄武岩浅池里有五只珠状海葵与两枚帽贝，一片海莴苣覆在岩缘，水纹轻轻折射",
+      "en": "Look into a shallow basalt pool with five beadlike anemones, two limpets and sea lettuce draped over one edge. Show subtle refraction"
+    },
+    "exercise": {
+      "zh": "将水面调平，比较岩石纹理和水下轮廓。",
+      "en": "Still the surface and compare the rock texture with the submerged outlines."
+    }
+  },
+  {
+    "id": "ginkgo-snow-seasonal-poster",
+    "medium": "wash",
+    "composition": "thirds",
+    "light": "mist",
+    "palette": "earth",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "一枝金黄银杏从纸面下缘斜伸，第一层薄雪停在扇形叶片上，右上方留白",
+      "en": "Draw a golden ginkgo branch entering from below. Rest the first dusting of snow on fan-shaped leaves. Leave the upper right empty"
+    },
+    "exercise": {
+      "zh": "只增加积雪厚度，观察叶片轮廓何时变得模糊。",
+      "en": "Increase only the snow depth. When does the fan shape disappear?"
+    }
+  },
+  {
+    "id": "seed-burst-season",
+    "medium": "photo",
+    "composition": "diagonal",
+    "light": "back",
+    "palette": "earth",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "褐色种荚裂开一条细缝，带白绒的种子沿同一阵风依次飘出，最近的纤维清晰可辨",
+      "en": "Split a brown seed pod along one seam. Release tufted seeds into a single breeze. Resolve individual fibers on the nearest seed"
+    },
+    "exercise": {
+      "zh": "让风从反方向吹来，核对绒丝方向与运动轨迹。",
+      "en": "Reverse the wind. Check the fibers against the new flight path."
+    }
+  },
+  {
+    "id": "zipper-bridge-diptych",
+    "medium": "studio",
+    "composition": "pair",
+    "light": "side",
+    "palette": "cool",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "上半幅是一条半开的金属拉链，下半幅用相同的弧线和比例将齿链变成步桥，布带变成河岸",
+      "en": "Show a partly open metal zipper above. Below, match its curve and size as the teeth become a footbridge and the fabric becomes riverbanks"
+    },
+    "exercise": {
+      "zh": "将两幅沿中轴对齐，查看齿链和桥面的转折点。",
+      "en": "Align both views and compare the bends in the teeth and the bridge."
+    }
+  },
+  {
+    "id": "correction-tape-canal-construction",
+    "medium": "model",
+    "composition": "iso",
+    "light": "soft",
+    "palette": "cool",
+    "ratio": "4:3",
+    "subject": {
+      "zh": "一枚透明修正带停在运河缺口，两只卷轴清晰可见，浅色带面从出口铺到对岸桥墩",
+      "en": "Park a clear correction tape roller beside a canal. Show both reels and run a pale strip from the tip to a pier on the opposite bank"
+    },
+    "exercise": {
+      "zh": "移近镜头，检查纸带是否真的接触到桥墩。",
+      "en": "Move closer and check if the tape actually touches the pier."
+    }
+  },
+  {
+    "id": "four-craft-tools",
+    "medium": "model",
+    "composition": "grid",
+    "light": "soft",
+    "palette": "earth",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "四格分别陈列木槌、角尺、铅锤与木刨，工具完整可见，每件下方保留等高的空白标签区",
+      "en": "Display a mallet, square, plumb bob and plane in separate cells. Show each tool in full with equal blank label space below"
+    },
+    "exercise": {
+      "zh": "改变一种工具的角度，比较各格之间的可比性。",
+      "en": "Rotate one tool and see whether the four views still compare well."
+    }
+  },
+  {
+    "id": "pendulum-wave-apparatus",
+    "medium": "model",
+    "composition": "front",
+    "light": "side",
+    "palette": "earth",
+    "ratio": "4:3",
+    "subject": {
+      "zh": "十五枚等大的木质摆锤从同一根横梁悬下，悬线逐渐变长，定格球心连成一条波浪的瞬间",
+      "en": "Suspend fifteen equal wooden bobs from a single beam on progressively longer threads. Freeze a moment when their centers trace a wave"
+    },
+    "exercise": {
+      "zh": "改用略高机位，检查每根悬线和对应摆锤是否仍能分清。",
+      "en": "Raise the camera slightly. Can each thread still be traced to its bob?"
+    }
+  },
+  {
+    "id": "four-soil-layers",
+    "medium": "model",
+    "composition": "front",
+    "light": "soft",
+    "palette": "earth",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "一根方形土柱露出四层剖面，从深色表土经过浅色淋溶层和红褐心土过渡到碎石母质，根系逐渐变细",
+      "en": "Expose a soil column with dark topsoil, a pale leached layer, reddish subsoil and stony parent material. Taper the roots with depth"
+    },
+    "exercise": {
+      "zh": "先隐藏颜色，仅凭颗粒和根系判断能否分层。",
+      "en": "Remove color. Are the layers still distinct by texture and roots?"
+    }
+  },
+  {
+    "id": "pollination-bead-atlas",
+    "medium": "beads",
+    "composition": "grid",
+    "light": "soft",
+    "palette": "moss",
+    "ratio": "1:1",
+    "subject": {
+      "zh": "用同样尺寸的拼豆依次搭出开花、蜜蜂携粉、幼果与种子四个场景，让花瓣颜色贯穿各格",
+      "en": "Use equal beads to build four scenes in sequence. Show a flower, a bee carrying pollen, a young fruit and seeds. Repeat the petal color across panels"
+    },
+    "exercise": {
+      "zh": "缩小到邮票尺寸，检查四格能否连成一个故事。",
+      "en": "Shrink the scene to stamp size. Can you follow the sequence?"
+    }
+  },
+  {
+    "id": "water-cycle-glass-sphere",
+    "medium": "model",
+    "composition": "center",
+    "light": "back",
+    "palette": "cool",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "透明球内的海面上方浮着薄云，雨落在山坡，溪流穿过林地注回海湾，水路连续可见",
+      "en": "Float a cloud above the sea in a glass sphere. Rain falls on the hillside. A stream winds through woods to the bay in one visible course"
+    },
+    "exercise": {
+      "zh": "改变球面反光的位置，检查山溪是否被遮挡。",
+      "en": "Shift the glass highlight and check that the stream remains visible."
+    }
+  },
+  {
+    "id": "module-seven-hero",
+    "medium": "studio",
+    "composition": "center",
+    "light": "soft",
+    "palette": "cool",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "一位米白色模块小助手正收好工具块，青色面罩上有两点小灯，珊瑚色角帽微微歪向一边",
+      "en": "An ivory modular helper packs a tool block. Two points glow on its cyan visor. Tilt its coral cap to one side"
+    },
+    "exercise": {
+      "zh": "把动作改成递出工具，保留面罩、角帽与身体比例。",
+      "en": "Have the helper offer the tool. Preserve visor, cap and proportions."
+    }
+  },
+  {
+    "id": "lantern-courier-ip",
+    "medium": "ink",
+    "composition": "diagonal",
+    "light": "dusk",
+    "palette": "verm",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "一位原创信使提纸灯穿过层层墨山，衣袖随跨步舒展，几何剪纸形状勾出帽檐",
+      "en": "An original courier carries a paper lantern through layers of ink mountains. A long sleeve opens mid-stride. Cut-paper shapes define the brim"
+    },
+    "exercise": {
+      "zh": "改变衣袖的弧度，判断行进方向是否依旧清楚。",
+      "en": "Change the curve of the sleeve. Is the direction of travel still clear?"
+    }
+  },
+  {
+    "id": "pebble-post-hero",
+    "medium": "felt",
+    "composition": "center",
+    "light": "soft",
+    "palette": "earth",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "一名圆石邮差从黄色挎包中抽出信封，头戴信封形帽子，绿色雨靴旁有一摊浅水",
+      "en": "A round pebble post carrier draws a letter from a yellow bag. Give it an envelope hat and green boots beside a shallow puddle"
+    },
+    "exercise": {
+      "zh": "让角色背对镜头，看哪些配件仍能辨认。",
+      "en": "Turn the carrier away from the camera. Which accessories identify it?"
+    }
+  },
+  {
+    "id": "workshop-keeper-house-miniature",
+    "medium": "model",
+    "composition": "iso",
+    "light": "soft",
+    "palette": "moss",
+    "ratio": "4:3",
+    "subject": {
+      "zh": "小工坊四周分布着同一位守护者的四个瞬间，依次收工具、查屋顶、修窗框、给幼苗浇水，围裙始终一致",
+      "en": "Place four moments around a tiny workshop. Its keeper stores tools, checks the roof, repairs a window and waters a seedling. Keep the same apron throughout"
+    },
+    "exercise": {
+      "zh": "把各个动作的剪影单独看，检查动作能否区分。",
+      "en": "Isolate the silhouettes. Can you tell the four tasks apart?"
+    }
+  },
+  {
+    "id": "woven-basket-linocut-diptych",
+    "medium": "print",
+    "composition": "pair",
+    "light": "side",
+    "palette": "earth",
+    "ratio": "3:4",
+    "subject": {
+      "zh": "上半幅拍摄一只柳编提篮，下半幅把同一只篮子转成黑赭双色木刻，提梁接头和柳条交点一一对应",
+      "en": "Photograph a willow basket above. Below, translate it into black and ochre relief print, matching the handle joints and weaving intersections"
+    },
+    "exercise": {
+      "zh": "加粗刀痕，找出最先消失的编织细节。",
+      "en": "Thicken the cuts and look for the first lost weave detail."
+    }
+  },
+  {
+    "id": "bakery-dawn-editorial",
+    "medium": "photo",
+    "composition": "depth",
+    "light": "dusk",
+    "palette": "earth",
+    "ratio": "4:3",
+    "subject": {
+      "zh": "天亮前的面包店，刚出炉的面包沿木托盘摆放，炉火擦亮面包外壳，窗外巷道仍在暗处",
+      "en": "In a bakery before dawn, line up warm loaves on wooden trays. Oven light grazes the crusts while the lane outside remains dark"
+    },
+    "exercise": {
+      "zh": "只提高窗外的亮度，判断读者感知的时间是否改变。",
+      "en": "Brighten only the window. Does the apparent time of day change?"
+    }
+  },
+  {
+    "id": "lacquer-line-marquetry",
+    "medium": "studio",
+    "composition": "overhead",
+    "light": "side",
+    "palette": "verm",
+    "ratio": "1:1",
+    "subject": {
+      "zh": "浅枫木板上嵌着黑、朱红与灰绿色漆木细条，在一角露出未填满的弧形沟槽与对应木条",
+      "en": "Set black, red and gray-green lacquer strips into pale maple. Leave one curved groove unfinished beside its matching strip"
+    },
+    "exercise": {
+      "zh": "把缺口填满，再比较哪一版更能解释制作过程。",
+      "en": "Fill the groove. Which version explains the craft more clearly?"
+    }
+  }
+]
